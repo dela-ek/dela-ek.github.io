@@ -6,16 +6,6 @@
     "category": "statistics",
     "dataset": "Randomized and policy studies",
     "url": "/projects/causal-inference.html",
-    "metrics": [
-      [
-        "42,613",
-        "randomized email customers"
-      ],
-      [
-        "378",
-        "paired policy-study stores"
-      ]
-    ],
     "tags": [
       "Causal inference",
       "Randomized experiments",
@@ -30,16 +20,6 @@
     "category": "forecasting",
     "dataset": "M5 Walmart sales",
     "url": "/projects/demand-forecasting.html",
-    "metrics": [
-      [
-        "38.8%",
-        "lower test MAE vs. seasonal naive"
-      ],
-      [
-        "90.5%",
-        "nominal 90% interval coverage"
-      ]
-    ],
     "tags": [
       "Time series",
       "Gradient boosting",
@@ -54,16 +34,6 @@
     "category": "statistics",
     "dataset": "ACTG 175 trial data",
     "url": "/projects/clinical-trial-analysis.html",
-    "metrics": [
-      [
-        "66.2",
-        "adjusted difference · CD4 cells/mm³"
-      ],
-      [
-        "38.0%",
-        "missing 96-week outcomes"
-      ]
-    ],
     "tags": [
       "Biostatistics",
       "Clinical trials",
@@ -78,16 +48,6 @@
     "category": "ml",
     "dataset": "Card transactions",
     "url": "/projects/cc-fraud-detection.html",
-    "metrics": [
-      [
-        "0.744",
-        "test average precision"
-      ],
-      [
-        "66.7%",
-        "test recall"
-      ]
-    ],
     "tags": [
       "Classification",
       "Rare events",
@@ -102,16 +62,6 @@
     "category": "forecasting",
     "dataset": "S&P 500 and Cboe VIX archives",
     "url": "/projects/nowcasting.html",
-    "metrics": [
-      [
-        "115.55",
-        "variance MAE · CRRN"
-      ],
-      [
-        "51",
-        "held-out test quarters"
-      ]
-    ],
     "tags": [
       "Financial markets",
       "Time series",
@@ -126,16 +76,6 @@
     "category": "ml",
     "dataset": "UCI sensor data",
     "url": "/projects/human-activity.html",
-    "metrics": [
-      [
-        "91.3%",
-        "held-out-person accuracy"
-      ],
-      [
-        "9",
-        "held-out participants"
-      ]
-    ],
     "tags": [
       "Signal processing",
       "Grouped validation",
@@ -150,16 +90,6 @@
     "category": "ml",
     "dataset": "Retail invoices",
     "url": "/projects/logistics-recsys.html",
-    "metrics": [
-      [
-        "4.79%",
-        "item similarity Recall@10"
-      ],
-      [
-        "2.14%",
-        "popularity Recall@10"
-      ]
-    ],
     "tags": [
       "Recommender systems",
       "Item similarity",
@@ -174,16 +104,6 @@
     "category": "statistics",
     "dataset": "Randomized email study",
     "url": "/projects/retention-uplift.html",
-    "metrics": [
-      [
-        "0.352%",
-        "IPW conversion increment"
-      ],
-      [
-        "8,523",
-        "held-out customers"
-      ]
-    ],
     "tags": [
       "Experimentation",
       "Uplift modeling",
@@ -198,16 +118,6 @@
     "category": "statistics",
     "dataset": "Retail invoice follow-up",
     "url": "/projects/customer-survival.html",
-    "metrics": [
-      [
-        "5,878",
-        "observed customers"
-      ],
-      [
-        "47.7%",
-        "estimated repeat by 90 days"
-      ]
-    ],
     "tags": [
       "Survival analysis",
       "Kaplan–Meier",
@@ -222,16 +132,6 @@
     "category": "analytics",
     "dataset": "Retailrocket event log",
     "url": "/projects/product-funnel-analytics.html",
-    "metrics": [
-      [
-        "0.642%",
-        "ordered seven-day conversion"
-      ],
-      [
-        "134,526",
-        "mature view-cohort visitors"
-      ]
-    ],
     "tags": [
       "SQL",
       "Product analytics",
@@ -246,16 +146,6 @@
     "category": "ml",
     "dataset": "UCI wholesale spending",
     "url": "/projects/wholesale-segmentation.html",
-    "metrics": [
-      [
-        "0.265",
-        "test silhouette"
-      ],
-      [
-        "0.884",
-        "mean bootstrap ARI"
-      ]
-    ],
     "tags": [
       "Segmentation",
       "K-means",
@@ -270,16 +160,6 @@
     "category": "analytics",
     "dataset": "Chronological sensor batches",
     "url": "/projects/model-monitoring.html",
-    "metrics": [
-      [
-        "5",
-        "future batches"
-      ],
-      [
-        "3",
-        "batches with performance warnings"
-      ]
-    ],
     "tags": [
       "MLOps",
       "Drift monitoring",
@@ -294,16 +174,6 @@
     "category": "statistics",
     "dataset": "Census PUMS microdata",
     "url": "/projects/survey-weighting.html",
-    "metrics": [
-      [
-        "36.4%",
-        "weighted bachelor-degree prevalence"
-      ],
-      [
-        "7,554",
-        "Delaware adults age 25+"
-      ]
-    ],
     "tags": [
       "Survey statistics",
       "ACS",
@@ -318,23 +188,12 @@
     "category": "statistics",
     "dataset": "SNAP email network · December 2026",
     "url": "/projects/organizational-communication-network.html",
-    "metrics": [
-      [
-        "34.7%",
-        "within-department links"
-      ],
-      [
-        "4.8%",
-        "degree-conditioned reference"
-      ]
-    ],
     "tags": [
       "Network science",
       "Graph clustering",
       "Spectral methods",
       "Python"
-    ],
-    "subtitle": "Departmental mixing and community structure"
+    ]
   },
   {
     "slug": "wearable-gait-analysis",
@@ -343,23 +202,12 @@
     "category": "ml",
     "dataset": "UCI Daphnet · December 2026",
     "url": "/projects/wearable-gait-analysis.html",
-    "metrics": [
-      [
-        "0.454",
-        "held-out detection AP"
-      ],
-      [
-        "10",
-        "participant-level test folds"
-      ]
-    ],
     "tags": [
       "Clinical research",
       "Wearable sensors",
       "Signal processing",
       "Grouped validation"
-    ],
-    "subtitle": "Freezing detection and short-horizon onset forecasting"
+    ]
   },
   {
     "slug": "human-activity-change-point",
@@ -368,16 +216,6 @@
     "category": "ml",
     "dataset": "UCI Daphnet · December 2026",
     "url": "/projects/human-activity-change-point.html",
-    "metrics": [
-      [
-        "26/237",
-        "CUSUM onsets detected"
-      ],
-      [
-        "7.69",
-        "unmatched alerts/hour"
-      ]
-    ],
     "tags": [
       "Sequential detection",
       "Signal processing",
@@ -391,16 +229,6 @@
     "category": "forecasting",
     "dataset": "1978 school influenza outbreak",
     "url": "/projects/influenza-sir-model.html",
-    "metrics": [
-      [
-        "3.87",
-        "fitted reproduction ratio"
-      ],
-      [
-        "23.93",
-        "held-out MAE · pupils"
-      ]
-    ],
     "tags": [
       "Differential equations",
       "Nonlinear estimation",
@@ -414,16 +242,6 @@
     "category": "statistics",
     "dataset": "Danish fire losses · 1980–1990",
     "url": "/projects/collective-risk-loss-reserves.html",
-    "metrics": [
-      [
-        "2,167",
-        "historical claims"
-      ],
-      [
-        "10/12",
-        "quarters in 90% interval"
-      ]
-    ],
     "tags": [
       "Compound distributions",
       "Actuarial statistics",
@@ -437,16 +255,6 @@
     "category": "ml",
     "dataset": "Original November 2023 report",
     "url": "/projects/house-price-regression.html",
-    "metrics": [
-      [
-        "48.593",
-        "reported KNN RMSE"
-      ],
-      [
-        "5",
-        "compared regression methods"
-      ]
-    ],
     "tags": [
       "Regularization",
       "Nearest neighbors",

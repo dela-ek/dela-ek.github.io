@@ -40,6 +40,7 @@ SE_z=\frac{\sqrt{G(t)}}{|\log\widehat S(t)|}.</annotation></semantics></math></p
 <p>First-invoice spend below vs at/above the training-free sample median (294.8 units) gives day-90 estimated repeat probability 41.1% vs 54.2% and restricted mean waits 66.5 vs 59.8 days. These are descriptive subgroups of 2,939 each, not adjustment for confounding. No IPCW or informative-censoring sensitivity model was executed.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>Report repeat probability and waiting time, with explicit censoring and entry-origin caveats. The descriptive differences do not identify an effect of changing invoice value.</p>
+<p><strong>Evidence scope and next validation.</strong> The time origin is the observed entry invoice, so the analysis concerns subsequent purchases among observed customers, not acquisition or contractual churn. In a prospective extension, define entry independently of the observation window, evaluate inverse-probability-of-censoring weights under explicit conditional censoring assumptions, and report uncertainty for the restricted mean at a prespecified time horizon.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>UCI Machine Learning Repository. Online Retail II [Dataset]. <a href="https://doi.org/10.24432/C5CG6D">Source</a></li>

@@ -40,6 +40,7 @@ p_{ik}=\frac{\exp(\eta_{ik})}{\sum_{j=1}^{6}\exp(\eta_{ij})}.</annotation></sema
 <p>Regularization grid and participant-level performance are actual diagnostics. The published feature subset is fixed; no alternative feature subset, sensor-placement or classifier-family ablation was run. A window-level random split was not used as a misleading comparator.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>The result supports historical scripted-activity classification on unseen people under this protocol, but should not be extrapolated to unrestricted activity or a patient-monitoring system.</p>
+<p><strong>Evidence scope and next validation.</strong> The participant, rather than the overlapping sensor window, is the appropriate primary independent unit for generalization. A future study should lock feature extraction and model selection on training participants, test on a separately collected cohort, and report participant-level macro performance and class-specific uncertainty. Scripted healthy-volunteer activities cannot substantiate patient-state forecasting or change-point detection claims.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>Reyes-Ortiz, J., Anguita, D., Ghio, A., Oneto, L., &amp; Parra, X. (2013). Human Activity Recognition Using Smartphones [Dataset]. UCI. <a href="https://doi.org/10.24432/C54S4K">Source</a></li>

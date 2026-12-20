@@ -42,6 +42,7 @@
 <p>Use contemporaneous daily cohort rate plots to show variation without selecting a new outcome window. The exact day-seven return and cumulative seven-day funnel are different estimands, not interchangeable retention definitions. Alternative window lengths, item-specific funnels and missing-event mechanisms were not rerun.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>The ordered measurement pipeline produces reproducible counts suitable for historical diagnosis, not causal attribution or evidence of true customer retention. Controlled online experiments provide a separate design for evaluating interventions [3]; that experimental design was not used for these descriptive counts.</p>
+<p><strong>Evidence scope and next validation.</strong> A funnel is defined by ordered events within an eligible observation window, not by an unordered intersection of event types. Additional validation should challenge tie handling, repeated events, late arrivals and right-censored cohorts with small hand-verifiable fixtures, then compare estimates by calendar and acquisition cohort. A causal intervention would require a separate experimental or quasi-experimental design.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>Retailrocket. E-commerce event log, public mirror [data]. <a href="https://huggingface.co/datasets/DanielKiani/RetailRocket-Recommender-Data/resolve/main/data/RetailRocket-Recommender-Data/data/events.csv">Source</a></li>

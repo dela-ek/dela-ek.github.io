@@ -1,4 +1,4 @@
-"""Guard the public project's catalog, case-study evidence and search metadata."""
+"""Guard the public project's catalog, privacy-safe case-study navigation and search metadata."""
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -45,13 +45,11 @@ for p in projects:
     assert len(cards) == 1, f"Missing/duplicate title in directory: {p['title']}"
     card = cards[0]
     assert card["data-category"] == p["category"]
-    for metric, label in p["metrics"]:
-        assert metric in card["data-search"] and label in card["data-search"], f"Missing search metric: {p['slug']}"
+    assert set(p) == {"slug", "title", "description", "category", "dataset", "url", "tags"}, f"Nonpublic fields in index: {p['slug']}"
     assert p["dataset"] in card["data-search"]
+    assert card["data-search"] == " ".join([p["title"], p["description"], p["dataset"], p["category"], *p["tags"]])
     case = Page(root / p["url"].lstrip("/"))
     case_text = norm(" ".join(case.text))
-    for metric, label in p["metrics"]:
-        assert metric in case_text, f"Case study lacks its catalog metric: {p['slug']} {metric}"
     assert p["dataset"] in case_text, f"Case study lacks dataset label: {p['slug']}"
 site_map = {n.text for n in ET.parse(root / "sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
 for p in projects:
@@ -63,4 +61,4 @@ for path in root.rglob("*.html"):
     assert page.meta.get("viewport"), f"Missing mobile viewport: {path}"
 for path in ["assets/fonts/dm-sans-regular.woff","assets/fonts/dm-sans-bold.woff","assets/fonts/fraunces-regular.woff","assets/dela_resume.pdf"]:
     assert (root / path).stat().st_size > 500, f"Missing/truncated asset: {path}"
-print(f"Validated {len(projects)} catalog records, evidence metrics, dataset labels, sitemap and all page headings.")
+print(f"Validated {len(projects)} catalog records, privacy-safe navigation, dataset labels, sitemap and all page headings.")

@@ -43,6 +43,7 @@ R_k=\frac{TP_k}{TP_k+FN_k}.</annotation></semantics></math></p>
 <p>Compare class-weight candidates on validation and the frozen decision point on test. AP reflects a sweep of scores without tuning on test; no threshold is optimized after validation. No alternative cost ratio, time horizon, case grouping or calibrated probability model was run. High discrimination does not imply optimal economic decisions.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>The held-out ranking and confusion matrix provide useful rare-event evidence under the specified benchmark, not a production fraud policy or financial-loss estimate.</p>
+<p><strong>Evidence scope and next validation.</strong> Average precision depends on event prevalence and is not a direct measure of losses avoided or probability calibration. A future temporal validation should freeze the threshold and compare ranking, reliability and expected net cost over a later independent period under a documented review capacity and cost matrix. Evaluate uncertainty with blocks appropriate to transaction dependence, not independent resampling of correlated transactions.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>ULB/Worldline European credit-card transaction classification benchmark (2013), TensorFlow public tutorial mirror [data]. <a href="https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv">Source</a></li>

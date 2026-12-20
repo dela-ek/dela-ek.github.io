@@ -45,6 +45,7 @@ W_b=\mathbf1\{B_b&gt;B_5+0.05\}.</annotation></semantics></math></p>
 <p>Recorded scenario threshold B_ref+0.05 flags three batches. For comparison, post-hoc application of thresholds B_ref+0.02 and B_ref+0.10 to the same stored scores would flag five and one batches, respectively. These are descriptive threshold sensitivities, not selected optimal settings. No calibrated repeated-monitoring false-positive guarantee or retraining benefit was measured.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>The frozen-batch benchmark demonstrates useful complementary drift and performance diagnostics. It is not evidence of a deployed monitoring system or proven change in the conditional label mechanism.</p>
+<p><strong>Evidence scope and next validation.</strong> A drift alarm is a screening decision and not proof of concept drift. Repeated batch tests can inflate false alarms even when each individual test is calibrated. A future protocol should prespecify the monitoring horizon, alert budget and multiple-testing or sequential correction, use only labels available at the monitoring cutoff, and separately quantify the benefit and cost of retraining.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>Vergara, A., et al. Gas Sensor Array Drift Dataset. UCI Machine Learning Repository. <a href="https://archive.ics.uci.edu/static/public/224/gas+sensor+array+drift+dataset.zip">Source</a></li>

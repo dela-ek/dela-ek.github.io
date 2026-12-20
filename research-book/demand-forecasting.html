@@ -41,6 +41,7 @@ I_t=[\max(0,\widehat y_t-R),\widehat y_t+R].</annotation></semantics></math></p>
 <p>Calibration radius 415.424 units. Splitting the untouched test outputs into chronological halves gives observed interval coverage 92.3% and 88.8%; this post-hoc split is not used to recalibrate. Comparison of leaf candidates and seasonal baseline assesses model complexity and relative forecasting error. No alternative horizon, store or stockout adjustment was evaluated.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>The model improves the historical one-day benchmark and exhibits approximately nominal empirical coverage; no formal time-series coverage guarantee or general retail demand claim is justified.</p>
+<p><strong>Evidence scope and next validation.</strong> Calibration and validation are distinct from model selection. Exchangeability of forecast residuals across time is not established by empirical interval coverage. For external validation, freeze the model, run rolling-origin evaluation in a new store or product segment, and report paired absolute-error differences with a time-block bootstrap and coverage conditional on demand level. Do not select a new model using the reported test observations.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>M5 competition daily sales file, public mirror; source distribution also recorded in project provenance. <a href="https://huggingface.co/datasets/kashif/M5/resolve/main/sales_train_validation.csv">Source</a></li>

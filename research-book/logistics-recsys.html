@@ -43,6 +43,7 @@
 <p>Neighbor grid and popularity comparator are actually evaluated. Coverage documents an upper constraint on retrieving novel items with the chosen catalogue. No different minimum-support rule, purchase weighting, cold-start strategy or time-window robustness study was run. Conditional held-out ranking is not evidence that recommendations would have altered purchases.</p>
 <h2 id="discussion-and-conclusion">Discussion and conclusion</h2>
 <p>Item similarity improves the historical conditional retrieval benchmark, while its absolute retrieval rate and catalogue constraints warrant further research before deployment.</p>
+<p><strong>Evidence scope and next validation.</strong> Offline ranking conditions on the next observed basket and on candidate availability, so it does not identify an intervention effect or inventory improvement. Further validation should compare coverage, retrieval and diversity for both returning and cold-start customers in a newly frozen chronological split; assess actual incremental purchases only with a randomized recommendation experiment.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>UCI Machine Learning Repository. Online Retail II [Dataset]. <a href="https://doi.org/10.24432/C5CG6D">Source</a></li>
