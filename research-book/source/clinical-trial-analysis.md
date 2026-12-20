@@ -82,4 +82,4 @@ The adjusted observed-endpoint association is positive, but nearly 38% missing o
 4. Breusch, T. S., & Pagan, A. R. (1979). A simple test for heteroscedasticity and random coefficient variation. Econometrica. [Source](https://doi.org/10.2307/1911963)
 5. Jarque, C. M., & Bera, A. K. (1987). A test for normality of observations and regression residuals. International Statistical Review, 55, 163–172. [Source](https://doi.org/10.2307/1403192)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/clinical-trial-analysis.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/clinical-trial-analysis.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

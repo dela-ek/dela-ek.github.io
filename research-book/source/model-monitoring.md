@@ -84,4 +84,4 @@ The frozen-batch benchmark demonstrates useful complementary drift and performan
 3. Scikit-learn. Linear models [technical documentation]. [Source](https://scikit-learn.org/stable/modules/linear_model.html)
 4. Vergara, A., Vembu, S., Ayhan, T., Ryan, M. A., Homer, M. L., & Huerta, R. (2012). Chemical gas sensor drift compensation using classifier ensembles. Sensors and Actuators B: Chemical, 166–167, 320–329. [Source](https://doi.org/10.1016/j.snb.2012.01.074)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/model-monitoring.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/model-monitoring.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

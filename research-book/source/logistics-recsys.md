@@ -77,4 +77,4 @@ Item similarity improves the historical conditional retrieval benchmark, while i
 1. UCI Machine Learning Repository. Online Retail II [Dataset]. [Source](https://doi.org/10.24432/C5CG6D)
 2. Sarwar, B., Karypis, G., Konstan, J., & Riedl, J. (2001). Item-based collaborative filtering recommendation algorithms. WWW10. [Source](https://www.ra.ethz.ch/CDstore/www10/papers/519/)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/logistics-recsys.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/logistics-recsys.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

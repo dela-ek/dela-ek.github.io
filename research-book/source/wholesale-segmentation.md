@@ -76,4 +76,4 @@ Two groups are a defensible exploratory segmentation under the chosen geometry; 
 2. Rousseeuw, P. J. (1987). Silhouettes: a graphical aid to the interpretation and validation of cluster analysis. Journal of Computational and Applied Mathematics, 20, 53–65. [Source](https://doi.org/10.1016/0377-0427(87)90125-7)
 3. Scikit-learn. Clustering and adjusted Rand evaluation [technical documentation]. [Source](https://scikit-learn.org/stable/modules/clustering.html)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/wholesale-segmentation.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/wholesale-segmentation.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

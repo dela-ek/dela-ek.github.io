@@ -74,4 +74,4 @@ The randomized evidence supports a positive assignment effect in the historical 
 3. Card, D., & Krueger, A. B. (1993). Minimum wages and employment: a case study of the fast food industry in New Jersey and Pennsylvania. NBER Working Paper 4509. [Source](https://doi.org/10.3386/w4509)
 4. Welch, B. L. (1947). The generalisation of Student's problems when several different population variances are involved. Biometrika, 34, 28–35. [Source](https://doi.org/10.1093/biomet/34.1-2.28)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/causal-inference.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/causal-inference.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

@@ -77,4 +77,4 @@ The held-out ranking and confusion matrix provide useful rare-event evidence und
 2. Scikit-learn. Logistic regression and linear models [technical documentation]. [Source](https://scikit-learn.org/stable/modules/linear_model.html)
 3. Dal Pozzolo, A., Caelen, O., Johnson, R. A., & Bontempi, G. (2015). Calibrating probability with undersampling for unbalanced classification. IEEE SSCI, 159–166. [Source](https://doi.org/10.1109/SSCI.2015.33)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/cc-fraud-detection.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/cc-fraud-detection.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

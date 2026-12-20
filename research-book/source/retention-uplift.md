@@ -74,4 +74,4 @@ The learned ranking shows an encouraging historical fixed-budget response estima
 2. Künzel, S. R., Sekhon, J. S., Bickel, P. J., & Yu, B. (2019). Metalearners for estimating heterogeneous treatment effects using machine learning. PNAS, 116, 4156–4165. [Source](https://doi.org/10.1073/pnas.1804597116)
 3. Scikit-learn. Linear models and ensemble methods [technical documentation]. [Source](https://scikit-learn.org/stable/modules/ensemble.html)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/retention-uplift.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/retention-uplift.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

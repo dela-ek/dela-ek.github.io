@@ -74,4 +74,4 @@ Report repeat probability and waiting time, with explicit censoring and entry-or
 2. Kaplan, E. L., & Meier, P. (1958). Nonparametric estimation from incomplete observations. JASA, 53, 457–481. [Source](https://doi.org/10.1080/01621459.1958.10501452)
 3. University of Washington. STAT 425 lecture notes: Survival analysis and Greenwood variance. [Source](https://faculty.washington.edu/yenchic/26W_stat425/Lec5_survival.html)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/customer-survival.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/customer-survival.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

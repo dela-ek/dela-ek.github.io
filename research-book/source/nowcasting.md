@@ -258,4 +258,4 @@ CRRN establishes four desirable mathematical properties under stated conditions:
 7. Ljung, G. M., & Box, G. E. P. (1978). On a measure of lack of fit in time series models. Biometrika, 65(2), 297–303. [Source](https://doi.org/10.1093/biomet/65.2.297)
 8. Andersen, T. G., Bollerslev, T., Diebold, F. X., & Labys, P. (2003). Modeling and forecasting realized volatility. Econometrica, 71(2), 579–625. [Source](https://doi.org/10.1111/1468-0262.00418)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/nowcasting.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/nowcasting.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

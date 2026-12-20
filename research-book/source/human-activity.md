@@ -73,4 +73,4 @@ The result supports historical scripted-activity classification on unseen people
 2. Scikit-learn. Multinomial logistic regression [technical documentation]. [Source](https://scikit-learn.org/stable/modules/linear_model.html)
 3. Anguita, D., Ghio, A., Oneto, L., Parra, X., & Reyes-Ortiz, J. L. (2013). A public domain dataset for human activity recognition using smartphones. ESANN 2013, 437–442. [Source](https://www.esann.org/sites/default/files/proceedings/legacy/es2013-84.pdf)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/human-activity.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/human-activity.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

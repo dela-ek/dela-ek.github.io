@@ -75,4 +75,4 @@ The design-based estimate answers the defined 2023 PUMS question with reproducib
 2. U.S. Census Bureau (2024). ACS and PRCS Design and Methodology, chapter 12: Variance Estimation. [Source](https://www2.census.gov/programs-surveys/acs/methodology/design_and_methodology/2024/acs_design_methodology_report_2024.pdf#page=216)
 3. Fay, R. E., & Train, G. F. (1995). Aspects of survey and model-based postcensal estimation of income and poverty characteristics for states and counties. Proceedings of the American Statistical Association, Survey Research Methods Section. [Source](https://www.census.gov/library/working-papers/1995/demo/fay-01.html)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/survey-weighting.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/survey-weighting.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

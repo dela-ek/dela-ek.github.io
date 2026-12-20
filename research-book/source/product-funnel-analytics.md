@@ -78,4 +78,4 @@ The ordered measurement pipeline produces reproducible counts suitable for histo
 2. SQLite. The WITH clause: ordinary common table expressions [technical documentation]. [Source](https://sqlite.org/lang_with.html)
 3. Kohavi, R., Longbotham, R., Sommerfield, D., & Henne, R. M. (2009). Controlled experiments on the web: survey and practical guide. Data Mining and Knowledge Discovery, 18, 140–181. [Source](https://doi.org/10.1007/s10618-008-0114-1)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/product-funnel-analytics.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/product-funnel-analytics.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

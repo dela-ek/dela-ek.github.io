@@ -87,4 +87,4 @@ The network displays strong department-associated mixing relative to these refer
 2. von Luxburg, U. (2007). A tutorial on spectral clustering. Statistics and Computing. [Source](https://arxiv.org/abs/0711.0189)
 3. Leicht, E. A., & Newman, M. E. J. (2008). Community structure in directed networks. Physical Review Letters, 100, 118703. [Source](https://doi.org/10.1103/PhysRevLett.100.118703)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/organizational-communication-network.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/organizational-communication-network.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

@@ -76,4 +76,4 @@ The model improves the historical one-day benchmark and exhibits approximately n
 4. Ljung, G. M., & Box, G. E. P. (1978). On a measure of lack of fit in time series models. Biometrika, 65, 297–303. [Source](https://doi.org/10.1093/biomet/65.2.297)
 5. Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. International Journal of Forecasting, 38(4), 1346–1364. [Source](https://doi.org/10.1016/j.ijforecast.2021.11.013)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/demand-forecasting.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/demand-forecasting.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.

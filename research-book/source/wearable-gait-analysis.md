@@ -88,4 +88,4 @@ The detection benchmark is substantially stronger than the onset forecast; the n
 2. Scikit-learn. Logistic regression and linear models [technical reference for the loss family; the study implements its own optimizer]. [Source](https://scikit-learn.org/stable/modules/linear_model.html)
 3. Bächlin, M., Plotnik, M., Roggen, D., Maidan, I., Hausdorff, J. M., Giladi, N., & Tröster, G. (2010). Wearable assistant for Parkinson's disease patients with the freezing of gait symptom. IEEE Transactions on Information Technology in Biomedicine, 14(2), 436–446. [Source](https://doi.org/10.1109/TITB.2009.2036165)
 
-**Numerical evidence:** [Portfolio case study](https://dela-ek.github.io/projects/wearable-gait-analysis.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
+**Numerical evidence:** [Case study](https://dela-ek.github.io/projects/wearable-gait-analysis.html) with public aggregate results, source-data links and scope. The implementation itself remains in the private source repository.
