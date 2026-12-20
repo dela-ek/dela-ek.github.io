@@ -373,3 +373,9 @@ p{margin-bottom:1rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media print{.site-header,.footer,.report-aside,.case-actions,.related-section,.directory-controls,.actions{display:none!important}.shell{width:100%}.report-layout{display:block}.case-hero,.band,.page-intro{background:white}.report-main{max-width:none}.project-card,figure{break-inside:avoid}body{font-size:11pt;color:#111}}
+
+/* Entry points for the accompanying long-form research monograph. */
+.research-chapter-link{font-size:.9rem;display:block;margin-top:9px}
+.research-book-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:30px 0 22px;padding:22px 24px;background:var(--tint);border:1px solid var(--line);border-radius:6px}
+.research-book-banner h3{margin:0 0 4px}.research-book-banner p{margin:0;color:var(--muted);max-width:680px}.research-book-banner .button{flex-shrink:0}
+@media(max-width:700px){.research-book-banner{align-items:flex-start;flex-direction:column;gap:14px;padding:18px}.research-book-banner .button{align-self:flex-start}}

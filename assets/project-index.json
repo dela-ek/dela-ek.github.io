@@ -97,26 +97,26 @@
   },
   {
     "slug": "nowcasting",
-    "title": "Retrospective macroeconomic nowcasting",
-    "description": "Expanding-window GDP-growth estimates using revised macro indicators, with real-time availability limits stated explicitly.",
+    "title": "Financial-market nowcasting",
+    "description": "Contractive recurrent remainder model for current-quarter market variance, with mathematical proofs, time-ordered evaluation and sensitivity analysis.",
     "category": "forecasting",
-    "dataset": "Historical macro series",
+    "dataset": "S&P 500 and Cboe VIX archives",
     "url": "/projects/nowcasting.html",
     "metrics": [
       [
-        "1.738",
-        "test MAE · annualized pp"
+        "115.55",
+        "variance MAE · CRRN"
       ],
       [
-        "2.262",
-        "lag-growth baseline MAE"
+        "51",
+        "held-out test quarters"
       ]
     ],
     "tags": [
-      "Macroeconomics",
+      "Financial markets",
       "Time series",
-      "Expanding window",
-      "Ridge regression"
+      "Recurrent networks",
+      "Model validation"
     ]
   },
   {

@@ -1,0 +1,60 @@
+/* Academic reading edition — independent from the compact recruiter-facing portfolio. */
+.research-book-body{background:#f9f8f4;color:#173139}
+.book-container{width:min(1100px,calc(100% - 64px));margin-inline:auto}
+.book-header{border-bottom:1px solid var(--line);background:#fff}
+.book-header-nav{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:20px;font-size:.92rem}
+.book-header-nav>div{display:flex;align-items:center;gap:24px}
+.book-brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.05rem}
+.book-header-nav a:not(.book-brand){color:var(--muted);text-decoration:none}
+.book-header-nav a:hover{text-decoration:underline}
+.book-crumb{font-size:.85rem;color:var(--muted);margin:28px 0;line-height:1.5}
+.book-cover{background:#173139;color:#fff;padding:clamp(34px,6vw,80px);border-radius:4px;border-top:5px solid #9cc7ba;position:relative}
+.book-cover-content{max-width:760px}
+.book-cover h1{font-size:clamp(2.6rem,5.7vw,5rem);line-height:1.03;letter-spacing:-.055em;margin:22px 0 18px}
+.book-kicker{font-size:.73rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-deep);margin:0 0 12px}
+.book-cover .book-kicker{color:#acd2c6}
+.book-subtitle{color:#d4e4e0;font-size:clamp(1.1rem,2vw,1.5rem);max-width:630px;line-height:1.55}
+.book-author{padding-top:17px;margin-bottom:32px;font-size:1.02rem;color:#fff}
+.book-cover-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px 24px}
+.book-cover-actions a{color:white}
+.book-cover-actions .book-primary{display:inline-block;background:#e5f1eb;color:#173139;font-weight:700;text-decoration:none;padding:12px 19px;border-radius:4px}
+.book-intro{max-width:780px;margin:46px 0 42px;color:var(--text)}
+.book-intro h2,.book-contents h2{font-size:1.9rem;line-height:1.2}
+.book-contents{padding-bottom:64px}
+.book-contents ol{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.book-contents li{border-bottom:1px solid var(--line)}
+.book-contents li>a{display:grid;grid-template-columns:48px minmax(0,1fr) 22px;align-items:start;gap:24px;padding:22px 12px;text-decoration:none;color:var(--ink)}
+.book-contents li>a:hover{background:#eef3ee}
+.chapter-n{font-size:.9rem;color:var(--teal-deep);font-weight:700;padding-top:3px;font-variant-numeric:tabular-nums}
+.book-contents h3{font-family:var(--serif);font-size:1.38rem;font-weight:400;letter-spacing:-.025em;margin:0 0 6px}
+.book-contents li p{color:var(--muted);margin:0;max-width:800px;font-size:.94rem;line-height:1.55}
+.chapter-arrow{color:var(--teal-deep);font-size:1.2rem}
+.chapter-head{max-width:940px;margin:0 0 34px;border-bottom:1px solid var(--line);padding:8px 0 28px}
+.chapter-head h1{font-size:clamp(2rem,4.3vw,3.5rem);line-height:1.14;max-width:950px;margin:11px 0 20px}
+.chapter-links{display:flex;flex-wrap:wrap;gap:12px 23px;font-size:.9rem}
+.book-layout{display:grid;grid-template-columns:210px minmax(0,790px);gap:clamp(24px,4vw,52px);align-items:start;margin:0 0 48px}
+.chapter-toc{position:sticky;top:22px;padding:14px 14px 16px 0;border-right:1px solid var(--line);font-size:.86rem}
+.chapter-toc p{font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;margin:0 0 8px}
+.chapter-toc nav{display:flex;flex-direction:column;gap:8px}
+.chapter-toc a{color:var(--muted);text-decoration:none;line-height:1.42}
+.chapter-toc a:hover{color:var(--teal);text-decoration:underline}
+.chapter-text{min-width:0;font-size:1.075rem;line-height:1.75;color:#23383b}
+.chapter-text h2{font-family:var(--serif);font-size:1.8rem;line-height:1.22;letter-spacing:-.025em;margin:38px 0 16px;padding-top:14px;border-top:1px solid var(--line)}
+.chapter-text h2:first-child{margin-top:0;border-top:0;padding-top:0}
+.chapter-text h3{font:700 1.1rem/1.45 var(--sans);letter-spacing:0;margin:28px 0 11px;color:#173139}
+.chapter-text p{margin:0 0 1rem}
+.chapter-text ul,.chapter-text ol{padding-left:1.45em}
+.chapter-text li{margin-bottom:.5em}
+.chapter-text math[display="block"]{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;text-align:center;margin:1.1em 0;padding:14px 7px;background:#f1f4ef;border-radius:3px;overflow-wrap:normal}
+.chapter-text math{font-size:1em;white-space:nowrap}
+.chapter-text math[display="inline"]{overflow-wrap:normal}
+.chapter-text figure{margin:28px 0;padding:14px;border:1px solid var(--line);background:white;border-radius:3px}
+.chapter-text figure img{width:100%;height:auto}
+.chapter-text figcaption{font-size:.85rem;color:var(--muted);padding-top:10px}
+.chapter-text #references~ol{font-size:.95rem;line-height:1.5}
+.chapter-pagination{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.book-footer{border-top:1px solid var(--line);font-size:.84rem;color:var(--muted);background:#f1f4ee}
+.book-footer .book-container{padding:22px 0;display:flex;align-items:center;flex-wrap:wrap;gap:12px 25px}
+.book-footer .book-container span{margin-left:auto}
+@media(max-width:740px){.book-container{width:calc(100% - 32px)}.book-header-nav{min-height:60px;gap:12px}.book-header-nav>div{gap:14px}.book-cover{padding:30px 23px}.book-layout{grid-template-columns:1fr;gap:20px}.chapter-toc{position:static;border-right:0;border:1px solid var(--line);padding:16px;background:#fff}.chapter-toc nav{display:grid;grid-template-columns:1fr 1fr;gap:9px 15px}.chapter-text{font-size:1rem}.chapter-text h2{font-size:1.55rem}.book-contents li>a{grid-template-columns:26px minmax(0,1fr) 14px;gap:12px;padding:18px 3px}.book-contents h3{font-size:1.2rem}.book-contents li p{font-size:.88rem}.book-footer .book-container span{margin-left:0;width:100%}}
+@media print{.book-header,.chapter-toc,.book-footer,.book-crumb,.chapter-pagination,.chapter-links{display:none}.book-container{width:100%}.book-layout{display:block}.chapter-text{font-family:Georgia,serif;color:#000}.chapter-text h2{break-after:avoid}.chapter-text figure{break-inside:avoid}.chapter-text math[display="block"]{overflow:visible;background:none}}

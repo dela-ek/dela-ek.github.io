@@ -14,4 +14,5 @@ jobs:
           python-version: '3.12'
       - run: python scripts/check_links.py
       - run: python scripts/check_portfolio.py
+      - run: python scripts/check_research_book.py
       - run: node --check assets/site.js && node --check assets/catalogue.js
