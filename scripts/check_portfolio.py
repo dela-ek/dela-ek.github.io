@@ -33,7 +33,7 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 projects = json.loads((root / "assets/project-index.json").read_text())
-assert len(projects) == 15, "Expected 15 verified project records"
+assert projects, "Expected verified project records"
 assert len({x["slug"] for x in projects}) == len(projects), "Duplicate project slugs"
 directory = Page(root / "projects/index.html")
 assert len(directory.cards) == len(projects), "Directory card count mismatch"

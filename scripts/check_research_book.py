@@ -6,7 +6,10 @@ root=Path(__file__).resolve().parents[1]
 subjects=json.loads((root/'assets/project-index.json').read_text())
 index=(root/'research-book/index.html').read_text()
 sections=['abstract','research-questions','data-and-study-scope','modeling-and-identification-assumptions','mathematical-formulation-and-model-development','theoretical-justification-and-convergence','results-and-diagnostic-tests','sensitivity-analysis','discussion-and-conclusion','references']
-assert len(subjects)==15
+assert subjects, "No research articles"
+assert 'data-topic=' in index and 'id="preface"' in index
+assert "from 15" not in index and "behind 15" not in index
+assert index.count('class="article-entry"') == len(subjects)
 sitemap=(root/'sitemap.xml').read_text()
 for p in subjects:
     slug=p['slug']
@@ -23,6 +26,8 @@ for p in subjects:
     assert url in index and url in (root/p['url'].lstrip('/')).read_text()
     assert url in sitemap
     assert 'Chapter Markdown' not in html
+    assert not re.search(r'Article \d+ of \d+',html)
+    assert 'class="article-byline"' in html
     assert '/research-book/source/' not in html
     assert 'private source repository' in body
 assert not (root/'research-book/source').exists()
@@ -34,4 +39,4 @@ for path in root.rglob('*.html'):
     assert not re.search(r'href="/(?:research-book/source/|assets/[^"]+/(?:RESULTS|FINANCIAL_RESULTS|gdp-benchmark-method)\.md|assets/[^"]+/(?:metrics|manifest)\.json)',public), path
 assert '/research-book/' in (root/'index.html').read_text()
 assert '/research-book/' in (root/'projects/index.html').read_text()
-print('Verified 15 complete research chapters, mathematical notation, source references, study plots and cross-links.')
+print(f'Verified {len(subjects)} complete research articles, mathematical notation, source references, study plots and cross-links.')
