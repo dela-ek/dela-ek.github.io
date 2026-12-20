@@ -22,8 +22,16 @@ for p in subjects:
     assert 'https://' in body.split('id="references"',1)[1]
     assert url in index and url in (root/p['url'].lstrip('/')).read_text()
     assert url in sitemap
-    assert (root/f'research-book/source/{slug}.md').is_file()
+    assert 'Chapter Markdown' not in html
+    assert '/research-book/source/' not in html
     assert 'private source repository' in body
+assert not (root/'research-book/source').exists()
+assert not list((root/'assets').glob('*/*.md'))
+assert not list((root/'assets').glob('*/metrics.json'))
+assert not list((root/'assets').glob('*/manifest.json'))
+for path in root.rglob('*.html'):
+    public=path.read_text()
+    assert not re.search(r'href="/(?:research-book/source/|assets/[^"]+/(?:RESULTS|FINANCIAL_RESULTS|gdp-benchmark-method)\.md|assets/[^"]+/(?:metrics|manifest)\.json)',public), path
 assert '/research-book/' in (root/'index.html').read_text()
 assert '/research-book/' in (root/'projects/index.html').read_text()
 print('Verified 15 complete research chapters, mathematical notation, source references, study plots and cross-links.')
