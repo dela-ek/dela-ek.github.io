@@ -59,6 +59,15 @@ for path in root.rglob("*.html"):
     assert page.h1 == 1, f"Expected one page heading: {path}"
     assert len(page.ids) == len(set(page.ids)), f"Duplicate IDs: {path}"
     assert page.meta.get("viewport"), f"Missing mobile viewport: {path}"
+    markup = path.read_text(encoding="utf-8")
+    book_link = '<a href="/research-book/">Research Book</a>'
+    if path.parent.name == "research-book":
+        nav = re.search(r'<nav\b[^>]*>.*?</nav>', markup, re.S)
+        assert nav and nav.group(0).count(book_link) == 1, f"Missing Research Book navigation: {path}"
+    else:
+        for menu in ("desktop-nav", "mobile-links"):
+            section = re.search(r'<div class="' + menu + r'">(.*?)</div>', markup, re.S)
+            assert section and section.group(1).count(book_link) == 1, f"Missing or duplicate Research Book link in {menu}: {path}"
 for path in ["assets/fonts/dm-sans-regular.woff","assets/fonts/dm-sans-bold.woff","assets/fonts/fraunces-regular.woff","assets/dela_resume.pdf"]:
     assert (root / path).stat().st_size > 500, f"Missing/truncated asset: {path}"
 print(f"Validated {len(projects)} catalog records, privacy-safe navigation, dataset labels, sitemap and all page headings.")
