@@ -1,0 +1,364 @@
+[
+  {
+    "slug": "causal-inference",
+    "title": "Causal inference & experimentation",
+    "description": "Randomized email conversion and paired-store employment DiD, with balance, attrition and identification limits.",
+    "category": "statistics",
+    "dataset": "Randomized and policy studies",
+    "url": "/projects/causal-inference.html",
+    "metrics": [
+      [
+        "42,613",
+        "randomized email customers"
+      ],
+      [
+        "378",
+        "paired policy-study stores"
+      ]
+    ],
+    "tags": [
+      "Causal inference",
+      "Randomized experiments",
+      "Difference-in-differences",
+      "Python"
+    ]
+  },
+  {
+    "slug": "demand-forecasting",
+    "title": "Retail sales forecasting with uncertainty",
+    "description": "Calendar-and-lag forecasting on actual daily sales, with chronological model selection and separate interval calibration.",
+    "category": "forecasting",
+    "dataset": "M5 Walmart sales",
+    "url": "/projects/demand-forecasting.html",
+    "metrics": [
+      [
+        "38.8%",
+        "lower test MAE vs. seasonal naive"
+      ],
+      [
+        "90.5%",
+        "nominal 90% interval coverage"
+      ]
+    ],
+    "tags": [
+      "Time series",
+      "Gradient boosting",
+      "Prediction intervals",
+      "Python"
+    ]
+  },
+  {
+    "slug": "clinical-trial-analysis",
+    "title": "Clinical trial analysis and missing outcomes",
+    "description": "Baseline-adjusted 96-week CD4 analysis, HC3 uncertainty and explicit sensitivity to missing trial outcomes.",
+    "category": "statistics",
+    "dataset": "ACTG 175 trial data",
+    "url": "/projects/clinical-trial-analysis.html",
+    "metrics": [
+      [
+        "66.2",
+        "adjusted difference · CD4 cells/mm³"
+      ],
+      [
+        "38.0%",
+        "missing 96-week outcomes"
+      ]
+    ],
+    "tags": [
+      "Biostatistics",
+      "Clinical trials",
+      "Missing data",
+      "ANCOVA"
+    ]
+  },
+  {
+    "slug": "cc-fraud-detection",
+    "title": "Credit-card fraud detection",
+    "description": "Chronological rare-event classification, validation-only model selection and a frozen decision threshold.",
+    "category": "ml",
+    "dataset": "Card transactions",
+    "url": "/projects/cc-fraud-detection.html",
+    "metrics": [
+      [
+        "0.744",
+        "test average precision"
+      ],
+      [
+        "66.7%",
+        "test recall"
+      ]
+    ],
+    "tags": [
+      "Classification",
+      "Rare events",
+      "Precision–recall",
+      "Python"
+    ]
+  },
+  {
+    "slug": "nowcasting",
+    "title": "Retrospective macroeconomic nowcasting",
+    "description": "Expanding-window GDP-growth estimates using revised macro indicators, with real-time availability limits stated explicitly.",
+    "category": "forecasting",
+    "dataset": "Historical macro series",
+    "url": "/projects/nowcasting.html",
+    "metrics": [
+      [
+        "1.738",
+        "test MAE · annualized pp"
+      ],
+      [
+        "2.262",
+        "lag-growth baseline MAE"
+      ]
+    ],
+    "tags": [
+      "Macroeconomics",
+      "Time series",
+      "Expanding window",
+      "Ridge regression"
+    ]
+  },
+  {
+    "slug": "human-activity",
+    "title": "Smartphone human activity recognition",
+    "description": "Six activities and 66 predeclared features; all fitting, selection and test participants remain separate.",
+    "category": "ml",
+    "dataset": "UCI sensor data",
+    "url": "/projects/human-activity.html",
+    "metrics": [
+      [
+        "91.3%",
+        "held-out-person accuracy"
+      ],
+      [
+        "9",
+        "held-out participants"
+      ]
+    ],
+    "tags": [
+      "Signal processing",
+      "Grouped validation",
+      "Classification",
+      "Python"
+    ]
+  },
+  {
+    "slug": "logistics-recsys",
+    "title": "Retail purchase recommendations",
+    "description": "Training-only item similarity recommends novel products in the next observed basket, compared with popularity.",
+    "category": "ml",
+    "dataset": "Retail invoices",
+    "url": "/projects/logistics-recsys.html",
+    "metrics": [
+      [
+        "4.79%",
+        "item similarity Recall@10"
+      ],
+      [
+        "2.14%",
+        "popularity Recall@10"
+      ]
+    ],
+    "tags": [
+      "Recommender systems",
+      "Item similarity",
+      "Ranking",
+      "Python"
+    ]
+  },
+  {
+    "slug": "retention-uplift",
+    "title": "Campaign response uplift",
+    "description": "T-learner targeting and held-out IPW conversion evaluation at a documented 30% campaign budget.",
+    "category": "statistics",
+    "dataset": "Randomized email study",
+    "url": "/projects/retention-uplift.html",
+    "metrics": [
+      [
+        "0.352%",
+        "IPW conversion increment"
+      ],
+      [
+        "8,523",
+        "held-out customers"
+      ]
+    ],
+    "tags": [
+      "Experimentation",
+      "Uplift modeling",
+      "IPW",
+      "T-learner"
+    ]
+  },
+  {
+    "slug": "customer-survival",
+    "title": "Time to repeat purchase",
+    "description": "Kaplan–Meier estimates, right censoring and restricted mean waiting time from actual customer invoices.",
+    "category": "statistics",
+    "dataset": "Retail invoice follow-up",
+    "url": "/projects/customer-survival.html",
+    "metrics": [
+      [
+        "5,878",
+        "observed customers"
+      ],
+      [
+        "47.7%",
+        "estimated repeat by 90 days"
+      ]
+    ],
+    "tags": [
+      "Survival analysis",
+      "Kaplan–Meier",
+      "Right censoring",
+      "Python"
+    ]
+  },
+  {
+    "slug": "product-funnel-analytics",
+    "title": "SQL product funnels and return cohorts",
+    "description": "Ordered view-to-cart-to-purchase SQL funnels and exact D7 return rates, using complete observation windows.",
+    "category": "analytics",
+    "dataset": "Retailrocket event log",
+    "url": "/projects/product-funnel-analytics.html",
+    "metrics": [
+      [
+        "0.642%",
+        "ordered seven-day conversion"
+      ],
+      [
+        "134,526",
+        "mature view-cohort visitors"
+      ]
+    ],
+    "tags": [
+      "SQL",
+      "Product analytics",
+      "Cohort analysis",
+      "Funnels"
+    ]
+  },
+  {
+    "slug": "wholesale-segmentation",
+    "title": "Wholesale customer segmentation",
+    "description": "Held-out cluster evaluation, spending profiles and bootstrap assignment stability on real wholesale customers.",
+    "category": "ml",
+    "dataset": "UCI wholesale spending",
+    "url": "/projects/wholesale-segmentation.html",
+    "metrics": [
+      [
+        "0.265",
+        "test silhouette"
+      ],
+      [
+        "0.884",
+        "mean bootstrap ARI"
+      ]
+    ],
+    "tags": [
+      "Segmentation",
+      "K-means",
+      "Stability",
+      "Customer analytics"
+    ]
+  },
+  {
+    "slug": "model-monitoring",
+    "title": "Sensor model monitoring and drift",
+    "description": "Frozen-model performance, Holm-corrected feature diagnostics and PSI across actual future sensor batches.",
+    "category": "analytics",
+    "dataset": "Chronological sensor batches",
+    "url": "/projects/model-monitoring.html",
+    "metrics": [
+      [
+        "5",
+        "future batches"
+      ],
+      [
+        "3",
+        "batches with performance warnings"
+      ]
+    ],
+    "tags": [
+      "MLOps",
+      "Drift monitoring",
+      "Calibration",
+      "Sensor data"
+    ]
+  },
+  {
+    "slug": "survey-weighting",
+    "title": "ACS survey estimation and uncertainty",
+    "description": "Education estimates and age-domain comparisons using official person weights and all 80 SDR replicate weights.",
+    "category": "statistics",
+    "dataset": "Census PUMS microdata",
+    "url": "/projects/survey-weighting.html",
+    "metrics": [
+      [
+        "36.4%",
+        "weighted bachelor-degree prevalence"
+      ],
+      [
+        "7,554",
+        "Delaware adults age 25+"
+      ]
+    ],
+    "tags": [
+      "Survey statistics",
+      "ACS",
+      "Replicate weights",
+      "Design-based inference"
+    ]
+  },
+  {
+    "slug": "organizational-communication-network",
+    "title": "Organizational communication network analysis",
+    "description": "Directed organizational email mixing, degree-conditioned reference and label-blind spectral community evaluation.",
+    "category": "statistics",
+    "dataset": "SNAP email network · December 2026",
+    "url": "/projects/organizational-communication-network.html",
+    "metrics": [
+      [
+        "34.7%",
+        "within-department links"
+      ],
+      [
+        "4.8%",
+        "degree-conditioned reference"
+      ]
+    ],
+    "tags": [
+      "Network science",
+      "Graph clustering",
+      "Spectral methods",
+      "Python"
+    ],
+    "subtitle": "Departmental mixing and community structure"
+  },
+  {
+    "slug": "wearable-gait-analysis",
+    "title": "Wearable gait analysis",
+    "description": "Participant-held-out recognition and short-horizon onset benchmarking on real Parkinson’s wearable recordings; temporal-feature ablation and precision–recall evaluation.",
+    "category": "ml",
+    "dataset": "UCI Daphnet · December 2026",
+    "url": "/projects/wearable-gait-analysis.html",
+    "metrics": [
+      [
+        "0.454",
+        "held-out detection AP"
+      ],
+      [
+        "10",
+        "participant-level test folds"
+      ]
+    ],
+    "tags": [
+      "Clinical research",
+      "Wearable sensors",
+      "Signal processing",
+      "Grouped validation"
+    ],
+    "subtitle": "Freezing detection and short-horizon onset forecasting"
+  }
+]
