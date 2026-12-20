@@ -1,0 +1,32 @@
+{
+  "nodes": 1005,
+  "source_directed_edges": 25571,
+  "self_messages_removed": 642,
+  "interpersonal_directed_edges": 24929,
+  "departments": 42,
+  "directed_density": 0.024706150522288955,
+  "edge_reciprocity": 0.7112198644149385,
+  "weak_components": 20,
+  "largest_weak_component_nodes": 986,
+  "strong_components": 203,
+  "largest_strong_component_nodes": 803,
+  "observed_within_department_share": 0.3467848690280396,
+  "degree_conditioned_expected_share": 0.04768991325954985,
+  "department_directed_modularity": 0.29909495576848977,
+  "label_permutation_mean": 0.046717984380947195,
+  "label_permutation_95pct_reference": [
+    0.041596133017770466,
+    0.05247302338641742
+  ],
+  "label_permutation_tail_proportion": 0.001,
+  "spectral_k_prespecified": 42,
+  "spectral_ari": 0.4151504564027721,
+  "spectral_nmi": 0.6988099045761306,
+  "spectral_ari_restart_range": [
+    0.3935544945606665,
+    0.4363084548710979
+  ],
+  "largest_component_excludes_nodes": 19,
+  "binary_projection_ari": 0.4173320167870911,
+  "binary_projection_nmi": 0.6941451441422893
+}

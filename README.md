@@ -1,6 +1,6 @@
 # Dela Akpalu portfolio
 
-Public GitHub Pages portfolio featuring 13 reproducible analyses on real datasets. Project source repositories remain private; public case studies explain data, methods, results and limitations with code available on request.
+Public GitHub Pages portfolio featuring 15 reproducible analyses on real datasets. Project source repositories remain private; public case studies explain data, methods, results and limitations with code available on request.
 
 - [Live portfolio](https://dela-ek.github.io/)
 - [Dataset catalogue](https://dela-ek.github.io/projects/data-sources.html)
