@@ -149,7 +149,7 @@ p{margin-bottom:1rem}
 .education p{margin:0;color:var(--muted);font-size:.85rem;line-height:1.4}
 .recognition h4:not(:first-child){margin-top:13px}
 .resume-section{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:30px;align-items:center}
-.resume-section h2{font-size:clamp(2rem,3vw,2.75rem)}
+.resume-section h2{font-size:clamp(2rem,3vw,2.75rem);margin-bottom:8px}
 .resume-section p:not(.kicker){font-size:1rem;color:var(--muted);margin-bottom:0}
 .resume-section .actions{justify-content:flex-end}
 .footer{background:var(--ink);color:#f4f8ef;padding-top:47px}
