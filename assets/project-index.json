@@ -360,5 +360,97 @@
       "Grouped validation"
     ],
     "subtitle": "Freezing detection and short-horizon onset forecasting"
+  },
+  {
+    "slug": "human-activity-change-point",
+    "title": "Human activity prediction and change-point detection",
+    "description": "Wearable sensor forecasting and sequential onset detection; nested participant validation and explicit negative comparative findings.",
+    "category": "ml",
+    "dataset": "UCI Daphnet · December 2026",
+    "url": "/projects/human-activity-change-point.html",
+    "metrics": [
+      [
+        "26/237",
+        "CUSUM onsets detected"
+      ],
+      [
+        "7.69",
+        "unmatched alerts/hour"
+      ]
+    ],
+    "tags": [
+      "Sequential detection",
+      "Signal processing",
+      "Participant validation"
+    ]
+  },
+  {
+    "slug": "influenza-sir-model",
+    "title": "Mechanistic influenza SIR modeling",
+    "description": "Fit a mechanistic compartment model to observed outbreak counts and evaluate chronological extrapolation and parameter sensitivity.",
+    "category": "forecasting",
+    "dataset": "1978 school influenza outbreak",
+    "url": "/projects/influenza-sir-model.html",
+    "metrics": [
+      [
+        "3.87",
+        "fitted reproduction ratio"
+      ],
+      [
+        "23.93",
+        "held-out MAE · pupils"
+      ]
+    ],
+    "tags": [
+      "Differential equations",
+      "Nonlinear estimation",
+      "Outbreak modeling"
+    ]
+  },
+  {
+    "slug": "collective-risk-loss-reserves",
+    "title": "Collective risk and aggregate loss variability",
+    "description": "Estimate aggregate loss variability and examine out-of-time distributional calibration, frequency overdispersion and tail sensitivity.",
+    "category": "statistics",
+    "dataset": "Danish fire losses · 1980–1990",
+    "url": "/projects/collective-risk-loss-reserves.html",
+    "metrics": [
+      [
+        "2,167",
+        "historical claims"
+      ],
+      [
+        "10/12",
+        "quarters in 90% interval"
+      ]
+    ],
+    "tags": [
+      "Compound distributions",
+      "Actuarial statistics",
+      "Monte Carlo"
+    ]
+  },
+  {
+    "slug": "house-price-regression",
+    "title": "House-price regression model comparison",
+    "description": "Recovered original research comparing five prediction methods, with a modern mathematical exposition and transparent evidence limitations.",
+    "category": "ml",
+    "dataset": "Original November 2023 report",
+    "url": "/projects/house-price-regression.html",
+    "metrics": [
+      [
+        "48.593",
+        "reported KNN RMSE"
+      ],
+      [
+        "5",
+        "compared regression methods"
+      ]
+    ],
+    "tags": [
+      "Regularization",
+      "Nearest neighbors",
+      "Cross-validation"
+    ]
   }
 ]

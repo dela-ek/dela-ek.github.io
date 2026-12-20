@@ -38,8 +38,8 @@ W_b=\mathbf1\{B_b&gt;B_5+0.05\}.</annotation></semantics></math></p>
 <h2 id="results-and-diagnostic-tests">Results and diagnostic tests</h2>
 <p>Validation Brier scores for C=0.01/0.1/1 are 0.00574/0.03124/0.04605. Reference Brier 0.00253. For batches 6–10, Brier 0.0291, 0.0298, 0.1168, 0.0883, 0.0970; each has 128/128 features Holm-significant under the stated reference tests. ROC AUC is 1.0 for batches 6–9 and 0.914 in batch 10. The contrast illustrates that discrimination can stay high while Brier deteriorates. Raw repeated measurements may weaken p-value calibration.</p>
 <figure>
-<img loading="lazy" src="/assets/model-monitoring/evaluation.png" alt="Observed study results and evaluation evidence. Original aggregate figure from the portfolio analysis." />
-<figcaption aria-hidden="true">Observed study results and evaluation evidence. Original aggregate figure from the portfolio analysis.</figcaption>
+<img loading="lazy" src="/assets/model-monitoring/evaluation.png" alt="Observed study results and evaluation evidence. Aggregate research evidence." />
+<figcaption aria-hidden="true">Observed study results and evaluation evidence. Aggregate research evidence.</figcaption>
 </figure>
 <h2 id="sensitivity-analysis">Sensitivity analysis</h2>
 <p>Recorded scenario threshold B_ref+0.05 flags three batches. For comparison, post-hoc application of thresholds B_ref+0.02 and B_ref+0.10 to the same stored scores would flag five and one batches, respectively. These are descriptive threshold sensitivities, not selected optimal settings. No calibrated repeated-monitoring false-positive guarantee or retraining benefit was measured.</p>
