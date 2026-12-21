@@ -156,8 +156,8 @@ p{margin-bottom:1rem}
 .footer-grid{display:grid;grid-template-columns:1.5fr .85fr .7fr;gap:38px;padding-bottom:37px}
 .footer h2{font-size:clamp(1.8rem,3vw,2.65rem);max-width:520px;line-height:1.15;color:#fff}
 .footer p:not(.kicker){color:#c8d9d2;font-size:.94rem;max-width:440px}
-.contact-button{background:#c7dfd0;border:1px solid #c7dfd0;color:var(--ink-deep)}
-.contact-button:hover{background:#fff;color:var(--ink-deep)}
+.contact-button,.evidence-panel .button.secondary{background:#c7dfd0;border:1px solid #c7dfd0;color:var(--ink-deep)}
+.contact-button:hover,.evidence-panel .button.secondary:hover{background:#fff;color:var(--ink-deep)}
 .footer-links{display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding-top:8px}
 .footer-links h3{font-size:1rem;color:#e8f1e8;margin:0 0 3px}
 .footer-links a{font-size:.91rem;color:#c8dace;text-decoration:none}
